@@ -1,0 +1,23 @@
+QUESTÕES TEÓRICAS:
+
+1)Se criarmos uma classe como public abstract class Funcionario, ela não poderá ser instanciada diretamente, pois é uma classe abstrata. Por isso, precisamos criar outra classe que herde dela. Essa nova classe poderá ser instanciada no programa e utilizar os métodos e atributos herdados da classe Funcionario. Assim, conseguimos instanciar a classe que herda, mas não a classe abstrata diretamente.
+
+2) O símbolo + significa que o atributo é público (public), ou seja, outras classes podem acessar e modificar esse atributo. Já o símbolo - significa que o atributo é2) privado (private), ou seja, somente a própria classe pode acessar ou modificar esse atributo. Isso é utilizado para controlar o acesso aos dados da classe.
+
+3) O nome técnico desse conceito é Herança. A herança permite reutilizar código, melhorar a organização e facilitar a escalabilidade do sistema. Ela é usada quando diferentes classes possuem características em comum, permitindo que essas características sejam definidas em uma classe base e herdadas por outras classes.
+
+4) Isso acontece porque podemos sobrescrever o método de bonificação em cada tipo de funcionário sem precisar modificar a classe Funcionario. Assim, cada classe pode ter sua própria implementação para calcular a bonificação. Esse conceito da Programação Orientada a Objetos se chama Polimorfismo.
+
+5) Não, um atributo private não pode ser acessado diretamente por outras classes. Para permitir o acesso de forma controlada, utilizamos propriedades com get e set. O get permite ler o valor do atributo e o set permite modificar o valor. Dessa forma, o atributo continua privado, mas pode ser acessado de maneira controlada.
+
+TEORIA:
+
+1) A Programação Orientada a Objetos (POO) é um paradigma de programação baseado no conceito de objetos, que representam elementos do mundo real ou abstratos. Esses objetos possuem atributos, que são características ou dados, e métodos, que representam ações ou comportamentos. Entre as vantagens da POO estão a organização do código, maior escalabilidade, manutenção facilitada e reutilização de código.
+
+2) Classe é um molde ou modelo usado para definir os atributos e métodos de um objeto. Ela representa uma estrutura que pode ser utilizada para criar objetos.
+
+3) Objetos são instâncias de uma classe, ou seja, são criações baseadas no molde definido pela classe.
+
+4) Herança é um conceito da Programação Orientada a Objetos que permite que uma classe herde atributos e métodos de outra classe. Ela é utilizada para organizar e reutilizar código, principalmente quando diferentes classes possuem características em comum.
+
+5) Uma classe abstrata é uma classe que não pode ser instanciada diretamente. Ela serve como base para outras classes que irão herdar seus métodos e atributos. Além disso, métodos abstratos geralmente precisam ser sobrescritos nas classes que herdam essa classe.

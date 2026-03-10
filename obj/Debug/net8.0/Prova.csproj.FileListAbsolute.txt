@@ -1,0 +1,14 @@
+C:\Users\365150624\Documents\Prova\bin\Debug\net8.0\Prova.exe
+C:\Users\365150624\Documents\Prova\bin\Debug\net8.0\Prova.deps.json
+C:\Users\365150624\Documents\Prova\bin\Debug\net8.0\Prova.runtimeconfig.json
+C:\Users\365150624\Documents\Prova\bin\Debug\net8.0\Prova.dll
+C:\Users\365150624\Documents\Prova\bin\Debug\net8.0\Prova.pdb
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.AssemblyInfoInputs.cache
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.AssemblyInfo.cs
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.csproj.CoreCompileInputs.cache
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.dll
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\refint\Prova.dll
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.pdb
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\Prova.genruntimeconfig.cache
+C:\Users\365150624\Documents\Prova\obj\Debug\net8.0\ref\Prova.dll
